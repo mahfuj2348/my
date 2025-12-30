@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahfuj Ullah | Portfolio</title>
+  <meta name="description"
+    content="Mahfuj Ullah - Digital Marketer, SEO Specialist, Content Writer & WordPress Developer. A highly interactive and animated personal portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Floating background orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Dynamic Header -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <div class="logo">Mahfuj</div>
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav__link active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#blog" class="nav__link">Blog</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Hey, I'm</p>
+        <h1 class="hero__title">
+          Mahfuj <span class="glow-text">Ullah</span>
+        </h1>
+        <h2 class="hero__subtitle typewriter">
+          <span id="typewriter-text"></span>
+          <span class="cursor">|</span>
+        </h2>
+        <p class="hero__description">
+          I help brands grow with
+          <span class="highlight">digital marketing</span>,
+          <span class="highlight">SEO strategy</span>,
+          <span class="highlight">high-converting content</span> and
+          <span class="highlight">professional WordPress websites</span>.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Let's Collaborate</a>
+        </div>
+        <!-- Video Editing group moved to the Skills section -->
+        <div class="hero__stats">
+          <div class="stat-card">
+            <span class="stat-number" data-target="7">0            npm start
+              
+            </span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="400">0</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="39">0</span>
+            <span class="stat-label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero-glass">
+          <div class="hero-glass__inner">
+            <div class="avatar-circle">
+              <div class="avatar-glow"></div>
+              <div class="avatar-placeholder">
+                <img src="mahfuj-ullah.jpg" alt="Portrait of Mahfuj Ullah" />
+              </div>
+            </div>
+            <div class="avatar-social">
+              <a class="avatar-social__item" href="https://wa.me/01721196343" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+              <a class="avatar-social__item" href="https://www.facebook.com/mah.fuj189" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </div>
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Focus</span>
+                <span class="meta-value">Digital Marketing & Web</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Bangladesh</span>
+              </div>
+              <div class="meta-item meta-pulse">
+                <span class="meta-label">Availability</span>
+                <span class="meta-value">Available for projects</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- hero-extra cards removed per user request -->
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="section__header">
+        <p class="section__eyebrow">About Me</p>
+        <h2 class="section__title">Growing brands with smart strategy & clean execution.</h2>
+      </div>
+      <div class="section__grid section__grid--about">
+        <div class="card card--about reveal-up">
+          <h3>Who I Am</h3>
+          <p>
+            I'm <strong>Mahfuj Ullah</strong>, a results‑driven
+            <strong>Digital Marketer</strong> with skills in
+            <strong>SEO</strong>, <strong>content writing</strong> and
+            <strong>WordPress development</strong>. I love mixing strategy,
+            creativity and data to build an online presence that actually
+            brings traffic, leads and sales.
+          </p>
+          <p>
+            From SEO‑optimized blog posts to complete WordPress sites and
+            marketing funnels, I focus on clean execution, clear messaging and
+            measurable results.
+          </p>
+        </div>
+        <div class="card card--about reveal-up delay-1">
+          <h3>What I Do</h3>
+          <ul class="pill-list">
+            <li>Digital Marketing Strategy</li>
+            <li>SEO (On‑page & Technical)</li>
+            <li>Content Writing & Blog Articles</li>
+            <li>WordPress Website Development</li>
+            <li>Landing Pages & Sales Funnels</li>
+            <li>Video Editing</li>
+            <li>AI Content Creation</li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="section__header">
+        <p class="section__eyebrow">Skills</p>
+        <h2 class="section__title">Marketing & web skills I work with daily.</h2>
+      </div>
+      <div class="section__grid section__grid--skills">
+        <div class="skills-group reveal-up">
+          <div class="skills-group__header">
+            <i class="fas fa-bullhorn skills-group__icon"></i>
+            <h3>Digital Marketing</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fab fa-digital-ocean chip__icon"></i>
+              <span>Digital Strategy</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fab fa-facebook chip__icon"></i>
+              <span>Social Media Marketing</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-chart-line chip__icon"></i>
+              <span>Campaign Planning</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-group reveal-up delay-1">
+          <div class="skills-group__header">
+            <i class="fas fa-search chip__icon--large"></i>
+            <h3>SEO & Content</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fas fa-code chip__icon"></i>
+              <span>On‑Page SEO</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-key chip__icon"></i>
+              <span>Keyword Research</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-pen-fancy chip__icon"></i>
+              <span>Content Writing</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-blog chip__icon"></i>
+              <span>SEO‑Optimized Blogs</span>
+            </div>
+          </div>
+        </div>
+        <div class="skills-group reveal-up delay-2">
+          <div class="skills-group__header">
+            <i class="fab fa-wordpress chip__icon--large"></i>
+            <h3>WordPress & Tools</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fab fa-wordpress chip__icon"></i>
+              <span>WordPress Development</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-puzzle-piece chip__icon"></i>
+              <span>Elementor / Page Builders</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fab fa-google chip__icon"></i>
+              <span>Google Analytics / Search Console</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-palette chip__icon"></i>
+              <span>Canva & Design Basics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Video Editing group -->
+        <div class="skills-group reveal-up delay-3">
+          <div class="skills-group__header">
+            <i class="fas fa-video chip__icon--large"></i>
+            <h3>Video Editing</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fas fa-ad chip__icon"></i>
+              <span>Ads Editing</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-film chip__icon"></i>
+              <span>Documentary Editing</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-sliders-h chip__icon"></i>
+              <span>Color Grading</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-headphones chip__icon"></i>
+              <span>Sound Design</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-play-circle chip__icon"></i>
+              <span>Motion Graphics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI Skills group -->
+        <div class="skills-group reveal-up delay-4">
+          <div class="skills-group__header">
+            <i class="fas fa-robot chip__icon--large"></i>
+            <h3>AI</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fas fa-pen-nib chip__icon"></i>
+              <span>AI Content</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-lightbulb chip__icon"></i>
+              <span>Prompt Engineering</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-robot chip__icon"></i>
+              <span>Automation</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fas fa-cogs chip__icon"></i>
+              <span>Model Workflows</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coding Skills group -->
+        <div class="skills-group reveal-up delay-5">
+          <div class="skills-group__header">
+            <i class="fas fa-code chip__icon--large"></i>
+            <h3>Coding</h3>
+          </div>
+          <div class="chip-row">
+            <div class="chip chip--animated">
+              <i class="fab fa-css3 chip__icon"></i>
+              <span>CSS</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fab fa-java chip__icon"></i>
+              <span>Java</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fab fa-python chip__icon"></i>
+              <span>Python</span>
+            </div>
+            <div class="chip chip--animated">
+              <i class="fab fa-html5 chip__icon"></i>
+              <span>HTML</span>
+            </div>
+          </div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Progress Section -->
+    <section class="section section--progress" id="skills-progress">
+      <div class="section__header">
+        <p class="section__eyebrow">Proficiency</p>
+        <h2 class="section__title">Language & Software Skills</h2>
+      </div>
+      <div class="progress-container reveal-up">
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-language"></i>
+              <span>English</span>
+            </div>
+            <span class="progress-percent" data-target="85">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="85"></div>
+          </div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-language"></i>
+              <span>Bangla</span>
+            </div>
+            <span class="progress-percent" data-target="95">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="95"></div>
+          </div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-file-excel"></i>
+              <span>Microsoft Excel</span>
+            </div>
+            <span class="progress-percent" data-target="80">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="80"></div>
+          </div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-file-word"></i>
+              <span>Microsoft Word</span>
+            </div>
+            <span class="progress-percent" data-target="90">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="90"></div>
+          </div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-video"></i>
+              <span>Video Editing</span>
+            </div>
+            <span class="progress-percent" data-target="75">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="75"></div>
+          </div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-header">
+            <div class="progress-label">
+              <i class="fas fa-image"></i>
+              <span>Photo Editing</span>
+            </div>
+            <span class="progress-percent" data-target="70">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" data-width="70"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="section__header">
+        <p class="section__eyebrow">Selected Work</p>
+        <h2 class="section__title">A few projects I'm proud of.</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal-up">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__content">
+            <h3>Neon Landing Page</h3>
+            <p>
+              A futuristic marketing website with neon glow effects,
+              parallax layers, and buttery-smooth scroll animations.
+            </p>
+            <div class="project-card__tags">
+              <span>HTML</span><span>CSS</span><span>GSAP</span>
+            </div>
+            <a href="javascript:void(0)" class="project-card__link">View Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-1">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__content">
+            <h3>Personal Brand Site</h3>
+            <p>
+              A personal brand portfolio focused on storytelling, smooth
+              transitions, and dynamic content sections.
+            </p>
+            <div class="project-card__tags">
+              <span>Next.js</span><span>Framer Motion</span>
+            </div>
+            <a href="javascript:void(0)" class="project-card__link">View Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-2">
+          <div class="project-card__overlay"></div>
+          <div class="project-card__content">
+            <h3>Dashboard Concept</h3>
+            <p>
+              A modern admin dashboard concept with glassmorphism, charts,
+              and subtle interface animations.
+            </p>
+            <div class="project-card__tags">
+              <span>React</span><span>CSS</span>
+            </div>
+            <a href="javascript:void(0)" class="project-card__link">View Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog">
+      <div class="section__header">
+        <p class="section__eyebrow">Mahfuj</p>
+        <h2 class="section__title">Thoughts, tutorials & experiments.</h2>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card reveal-up">
+          <a href="https://medium.com/@mahfujadsens190/why-seo-is-the-most-important-thing-for-online-success-1660fdb0036e" target="_blank" rel="noreferrer" class="blog-card__inner">
+            <div class="blog-card__thumb">
+              <img src="asset/blog1.jpg" alt="Why SEO Is the Most Important Thing for Online Success" />
+              <div class="blog-card__thumb-overlay"></div>
+              <span class="blog-card__tag">SEO</span>
+            </div>
+            <div class="blog-card__body">
+              <h3>Why SEO Is the Most Important Thing for Online Success</h3>
+              <p>
+              In the ever-evolving digital landscape of 2025, where billions of websites compete for attention and artificial intelligence shapes search behaviors, Search Engine Optimization (SEO) stands as the undisputed cornerstone of online success. 
+              </p>
+              <span class="blog-card__meta">Read on external site ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card reveal-up delay-1">
+          <a href="https://medium.com/@mahfujadsens190/crafting-a-winning-digital-marketing-strategy-for-2025-the-ultimate-guide-15fee8380009" target="_blank" rel="noreferrer" class="blog-card__inner">
+            <div class="blog-card__thumb thumb-alt">
+              <img src="asset/blog2.JPG" alt="Crafting a Winning Digital Marketing Strategy for 2025: The Ultimate Guide" />
+              <div class="blog-card__thumb-overlay"></div>
+              <span class="blog-card__tag">Digital Marketing</span>
+            </div>
+            <div class="blog-card__body">
+              <h3>Crafting a Winning Digital Marketing Strategy for 2026: The Ultimate Guide</h3>
+              <p>
+                As we close out 2025 on December 30, the digital marketing landscape has never been more dynamic — or demanding. Global digital ad spending has surged to approximately $734.6 billion this year, with AI-driven tools, hyper-personalization, and omnichannel experiences dominating the conversation.
+              </p>
+              <span class="blog-card__meta">Read on external site ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="blog-card reveal-up delay-2">
+          <a href="https://qr.ae/pC9BAb" target="_blank" rel="noreferrer" class="blog-card__inner">
+            <div class="blog-card__thumb thumb-alt-2">
+              <img src="asset/blog3.JPG" alt="The Ultimate Video Editing Guide for 2026: From Beginner to Pro" />
+              <div class="blog-card__thumb-overlay"></div>
+              <span class="blog-card__tag">Tutorial</span>
+            </div>
+            <div class="blog-card__body">
+              <h3>The Ultimate Video Editing Guide for 2026: From Beginner to Pro</h3>
+              <p>
+                As we wrap up 2025 on December 30, video content dominates the digital world more than ever. Short-form videos on TikTok and Reels drive billions of views, while long-form YouTube essays and cinematic storytelling 
+
+              </p>
+              <span class="blog-card__meta">Read on external site ↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+      <p class="blog-note">
+
+      </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="section__header">
+        <p class="section__eyebrow">Contact</p>
+        <h2 class="section__title">Have an idea? Let's build it.</h2>
+      </div>
+      <div class="section__grid section__grid--contact">
+        <div class="card card--contact reveal-up">
+          <h3>Let's Create Something Wow</h3>
+          <p>
+            Tell me about your project, product, or idea. I'm always excited
+            to collaborate on beautiful and high-impact experiences.
+          </p>
+
+          <!-- Social icons (icons-only, glow on hover) -->
+          <div class="contact-social-icons" aria-label="Social profiles">
+            <a class="icon-btn" href="https://github.com/mahfuj2348" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a class="icon-btn"
+              href="https://www.linkedin.com/in/md-mahfuj-ullah-35a8b4273?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+              target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a class="icon-btn" href="https://wa.me/8801721196343" target="_blank" rel="noopener noreferrer"
+              aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a class="icon-btn" href="https://www.facebook.com/mah.fuj189" target="_blank" rel="noopener noreferrer"
+              aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+        <form class="form card card--contact reveal-up delay-1" action="https://formsubmit.co/mahfug3@gmail.com"
+          method="POST" autocomplete="off">
+
+          <!-- Hidden settings -->
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" type="text" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" name="subject" placeholder="Project / Collaboration" />
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me a bit about what you need"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message
+          </button>
+
+          <p class="form-note"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dynamic Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="logo">Mahfuj</div>
+        <p>Designed & Developed by Mahfuj with passion and a lot of coffee.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__meta">
+        <span id="footer-year"></span>
+        <span class="dot">•</span>
+        <span>All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
